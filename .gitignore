@@ -1,0 +1,7 @@
+node_modules/
+.next/
+flexfit.db
+tsconfig.tsbuildinfo
+.env
+.env.local
+*.log
